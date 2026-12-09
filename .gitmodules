@@ -17,6 +17,9 @@
 [submodule "goldfish"]
 	path = goldfish
 	url = https://github.com/stocnet/goldfish
+[submodule "infernet"]
+	path = infernet
+	url = https://github.com/stocnet/infernet
 [submodule "manynet"]
 	path = manynet
 	url = https://github.com/stocnet/manynet
